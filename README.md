@@ -1,18 +1,15 @@
 # MLflow Internship
 
-## Task: Data Visualization
+## Week 1 Day 1 - Clone & Run MLflow
+- Created workspace: ai-ml-internship
+- Created venv: python -m venv venv
+- Installed: mlflow, scikit-learn, pandas
+- Ran: mlflow ui -> http://127.0.0.1:5000
+- Proof: Screenshot of MLflow Welcome page
+- Project: OmniRetail AI
 
-Visualizations using Python, Seaborn & Matplotlib on Iris dataset.
-
-### Files
-- `visualization.py` - Code to generate all plots
-- `dist_plot.png` - Distribution of Sepal Length by Species
-- `corr_plot.png` - Correlation Heatmap of Iris Features
-- `loss_plot.png` - Training vs Validation Loss Trend
-
-### How to Run
-```bash
-py -m venv venv
-.\venv\Scripts\Activate.ps1
-py -m pip install seaborn pandas matplotlib
-py visualization.py
+## Data Visualization
+- visualization.py
+- dist_plot.png - distribution plot
+- corr_plot.png - correlation heatmap
+- loss_plot.png - loss trend
